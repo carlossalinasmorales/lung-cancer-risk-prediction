@@ -1,8 +1,10 @@
 # 🩺 Predicción de Riesgo de Cáncer de Pulmón
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io)
-[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.3+-orange.svg)](https://scikit-learn.org)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.27.2-red.svg)](https://streamlit.io)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.2.2-orange.svg)](https://scikit-learn.org)
+[![Pandas](https://img.shields.io/badge/Pandas-1.5.3-green.svg)](https://pandas.pydata.org)
+[![NumPy](https://img.shields.io/badge/NumPy-1.23.5-blue.svg)](https://numpy.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Este proyecto utiliza **aprendizaje automático (machine learning)** para predecir la probabilidad de que una persona desarrolle cáncer de pulmón, basándose en factores como edad, género, exposición a agentes de riesgo y antecedentes médicos. Incluye una aplicación interactiva construida con **Streamlit** y un modelo entrenado con **scikit-learn**.
@@ -73,19 +75,21 @@ El modelo fue entrenado con un dataset que contiene características relevantes 
 ```
 lung-cancer-risk-prediction/
 │
-├── app.py                          # Interfaz Streamlit
-├── train_model.py                  # Entrenamiento y guardado del modelo
-├── lung_cancer_model.pkl           # Modelo final entrenado (serializado)
-├── requirements.txt                # Dependencias del proyecto
-├── README.md                       # Documentación del proyecto
+├── app/
+|     └──app.py                          # Interfaz Streamlit
+| 
+├── src/  
+|     └──train_model.py                 # Entrenamiento y guardado del modelo        
 │
 ├── data/
 │   └── lung_cancer_dataset.csv     # Dataset original
+│   └── lung_cancer_model.pkl       # Modelo final entrenado (serializado)
 │
 ├── notebook/
-│   └── exploracion_modelado.ipynb  # Exploración y análisis de datos
+│   └── analisis.ipynb  # Exploración y análisis de datos
 │
-└── assets/                         # (Opcional) Imágenes y recursos adicionales
+├── requirements.txt                # Dependencias del proyecto
+├── README.md                       # Documentación del proyecto
 ```
 
 ## ⚙️ Instalación
