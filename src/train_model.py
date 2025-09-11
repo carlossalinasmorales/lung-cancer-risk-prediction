@@ -49,5 +49,5 @@ final_pipeline.fit(X, y)
 # =========================
 # 5. Guardar modelo en .pkl
 # =========================
-joblib.dump(final_pipeline, "lung_cancer_model.pkl", compress=3)
-print("💾 Modelo final guardado en 'lung_cancer_model.pkl'")
+joblib.dump(final_pipeline, "../model/lung_cancer_model.pkl", compress=3)
+print("💾 Modelo final guardado en './model/lung_cancer_model.pkl'")

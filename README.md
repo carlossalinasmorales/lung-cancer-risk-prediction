@@ -83,6 +83,8 @@ lung-cancer-risk-prediction/
 │
 ├── data/
 │   └── lung_cancer_dataset.csv     # Dataset original
+│
+├──|models/
 │   └── lung_cancer_model.pkl       # Modelo final entrenado (serializado)
 │
 ├── notebook/

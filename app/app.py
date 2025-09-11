@@ -5,7 +5,7 @@ import joblib
 # =========================
 # 1. Cargar modelo entrenado
 # =========================
-model = joblib.load("./data/lung_cancer_model.pkl")
+model = joblib.load("./models/lung_cancer_model.pkl")
 
 # =========================
 # 2. Título y descripción
